@@ -16,7 +16,7 @@
   <a href="mailto:koushikdubey2004@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
+  <a href="www.linkedin.com/in/koushik-dubey-966275239">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
@@ -198,7 +198,7 @@ I'm always interested in connecting with professionals, analysts, recruiters and
 Whether it's discussing analytics, collaborating on projects, sharing ideas or exploring career opportunities, I'd love to connect!
 
 <p align="center">
-  <a href="mailto:koushikdubey2004@gmail.com">
+  <a href="koushikdubey2004@gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/Koushikdubey">
