@@ -16,9 +16,9 @@
   <a href="mailto:koushikdubey2004@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="www.linkedin.com/in/koushik-dubey-966275239">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/koushik-dubey-966275239/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 </p>
 
 ---
@@ -195,9 +195,9 @@ Crack-ED | October 2023 – January 2024
 ## 🤝 Let's Connect & Collaborate!
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/koushik-dubey-966275239/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/koushik-dubey-966275239/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
   <a href="https://leetcode.com/u/Koushik_Dubey/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-Explore%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
