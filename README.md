@@ -191,28 +191,26 @@ Crack-ED | October 2023 – January 2024
 
 ---
 
+
 ## 🤝 Let's Connect & Collaborate!
 
-I'm always interested in connecting with professionals, analysts, recruiters and data enthusiasts.
-
-Whether it's discussing analytics, collaborating on projects, sharing ideas or exploring career opportunities, I'd love to connect!
-
 <p align="center">
-  <a href="koushikdubey2004@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="https://www.linkedin.com/in/koushik-dubey-966275239/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/Koushikdubey">
-    <img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://leetcode.com/u/Koushik_Dubey/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Explore%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="www.linkedin.com/in/koushik-dubey-966275239">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="mailto:koushikdubey2004@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <b>💡 Data is everywhere. Insights make the difference.</b>
+  <b>📊 Open to Data Analyst, Business Analyst & Business Intelligence opportunities.</b>
 </p>
 
 <p align="center">
-  ⭐ If you find my work interesting, feel free to explore my repositories and connect!
+  <i>Turning Data into Insights. Turning Insights into Impact.</i>
 </p>
+
